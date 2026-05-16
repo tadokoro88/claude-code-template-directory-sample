@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "deny": [
+      "Write(project/00_DUMP.md)",
+      "Edit(project/00_DUMP.md)"
+    ]
+  }
+}
